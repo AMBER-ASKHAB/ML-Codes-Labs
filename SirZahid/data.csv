@@ -1,0 +1,11 @@
+Age,Salary,Will purchase
+Adult,Low,0
+Adult,High,1
+Old,High,1
+Teen,Low,0
+Old,Low,0
+Adult,High,1
+Teen,High,0
+Teen,Low,0
+Old,High,1
+Adult,Low,0
