@@ -1,0 +1,13 @@
+-- STOCK MARKET PREDICTION SYSTEM (PROJECT DOCUMENTATION) --
+=>HANDLING TIME SERIES DATA 
+Data => Preprocessing => LSTM MODEL(LONG SHORT TERM MEMORY- SPECIALLY DESIGNED TO HANDLE TIME SERIES DATA, ALSO speech and text )  => Train the model => Testing the model => Deploy
+
+2.Tools Required for it 
+ 1.Tensor flow (create NN)
+ 2.Y finance 
+ 3.Matplotlib
+ 4.numpy 
+ 5.pandas 
+ 6.streamlit 
+
+py -m pip install package_name
